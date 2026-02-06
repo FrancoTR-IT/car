@@ -1,0 +1,121 @@
+html{
+    background-color: black;
+    font-family: Roboto, sans-serif;
+}
+
+h1{
+    color:white;
+}
+
+.clase.Subtitulo{
+    color:white;
+}
+
+.botnGoogle{
+    display:inline-flex;
+    gap: 12px;
+    border: 1px solid white;
+    color:#fff;
+    padding:15px 32px;
+    text-decoration: none;
+    font-size: 1.4rem;
+    border-radius:12px;
+    box-shadow: .2rem .7rem 3rem grey;
+}
+.botnGoogle img{
+    width:35px;
+}
+
+.botnApple{
+    display:inline-flex;
+    gap: 12px;
+    justify-content: center;
+    border: 1px solid white;
+    color:#fff;
+    padding:15px 32px;
+    text-decoration: none;
+    font-size: 1.4rem;
+    border-radius:12px;
+    min-width:200px;
+    box-shadow: .2rem 1rem 3rem grey;
+
+}
+
+.botnApple img{
+    width:35px;
+    object-fit:contain;
+}
+
+.contenedor-derecha {
+    width: 45%;           /* Ocupa solo la mitad derecha */
+    padding-top:25vh;
+}
+
+.contenedor-derecha .Botones {
+    justify-content: flex-start;  /* Botones alineados a la izquierda dentro del contenedor */
+}
+
+.contenedor-izquierda img{
+    max-width: 100%;
+    height:auto;
+}
+.contenedor-izquierda{
+    width:50%;
+    display:flex;
+    justify-content: content;
+    align-items: center;
+}
+
+.contenedor-principal {
+    display: flex;          /* Pone izquierda y derecha lado a lado */
+    height: 100vh;          /* Ocupa toda la altura de la pantalla */
+}
+
+p{
+    color:white;
+}
+
+.tyc{
+    color:lightcoral;
+    text-decoration: none;
+    transition: all .4s ease-in-out;
+    text-shadow: .2rem .5rem 1rem lightblue;
+}
+
+.letraschiquitas{
+    margin-top:2rem;
+}
+h1,h2{
+    text-shadow: .2rem .7rem 1rem lightgray;
+}
+h1{
+    font-size: 3rem;
+}
+h2{
+    font-size: 2rem;
+}
+
+.botnApple,.botnGoogle{
+    transition: all .5s ease-in-out;
+}
+
+.botnApple:hover,.botnGoogle:hover{
+    box-shadow: .2rem .7rem 1rem lightgray;
+    color:#000;
+    border: 1px solid black;
+    background-color: white;
+}
+
+.tyc:hover{
+    color:lightseagreen;
+    text-decoration: none;
+    text-shadow: .2rem .5rem .7rem white;
+}
+
+.copyright{
+    position: fixed;
+    bottom:5px;
+    right: 40px;
+    color:white;
+
+}
