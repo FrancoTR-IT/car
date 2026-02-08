@@ -119,3 +119,16 @@ h2{
     color:white;
 
 }
+
+.registro a{
+    color:lightseagreen;
+    text-decoration: none;
+    transition: all .4s ease-in-out;
+    text-shadow: .2rem .5rem 1rem lightblue;
+}
+
+.registro a:hover{
+    color:lightcoral;
+    text-decoration: none;
+    text-shadow: .2rem .5rem .7rem white;
+}
