@@ -48,6 +48,23 @@ function getSignupFormErrors(firstname, email, password, repeatPassword) {
     return errors;
 }
 
+function getLoginFormErrors(email, password) {
+    let errors = [];
+    if (email === '' || email == null) {
+        errors.push('Necesitas un correo')
+        email_input.parentElement.classList.add('incorrect')
+    }
+    if (password === '' || password == null) {
+        errors.push('Contraseña requerida')
+        password_input.parentElement.classList.add('incorrect')
+    }
+    if (password.length < 8) {
+        errors.push('La contraseña al menos debe de tener 8 caracteres')
+        password_input.parentElement.classList.add('incorrect')
+    }
+    return errors;
+}
+
 const allInputs = [firstname_input, email_input, password_input, repeat_password_input]
 allInputs.forEach(input => {
     input.addEventListener('input', () => {

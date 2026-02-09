@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 :root{
 
-    --accdent-color: gray;
+    --accdent-color: #11e9;
     --base-color:white;
     --text-color: #2e2b41;
     --input-color: #F3F0FF;
@@ -25,13 +25,14 @@ body{
     min-height: 100vh;
     background-image: url(pexels-edurawpro-21299251.jpg);
     background-size: cover;
-    background-position: right;
+    background-position:30% 30% 50% 50%;
     overflow:hidden;
 }
 
 .wrapper{
     box-sizing: border-box;
-    background-color: var(--base-color);
+    background-color: rgb(0,0,0,0.3);
+    backdrop-filter: blur(2rem);
     height:100vh;
     width: max(40%,600px);
     padding:10px;
@@ -46,6 +47,7 @@ h1{
     font-size: 3rem;
     font-weight: 900;
     text-transform: uppercase;
+    color: var(--accdent-color);
 }
 
 form{
@@ -98,15 +100,21 @@ form input:hover{
 
 form input:focus{
     outline:none;
-    border-color:var(--text-color)
+    border-color:var(--text-color);
+    
 }
 
 div:has(input:focus)> label{
     background-color: var(--text-color);
+    
 }
 
+
 form input::placeholder{
-    color:var(--text-color);    
+    color:var(--text-color); 
+    div:has(input:focus)> label{
+    background-color: var(--text-color);  
+    }   
 }
 
 form button{
@@ -134,6 +142,13 @@ a{
 
 a:hover{
     text-decoration: underline;
+    color: var(--text-color)
+}
+
+#login{
+    font-weight: 600;
+    text-shadow: .1rem .1rem 1rem #F3F0FF;
+
 }
 
 @media(max-width: 1100px){

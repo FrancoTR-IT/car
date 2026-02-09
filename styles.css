@@ -132,3 +132,20 @@ h2{
     text-decoration: none;
     text-shadow: .2rem .5rem .7rem white;
 }
+
+.inicio-sesion-correo{
+    margin-top: 20px;
+}
+.inicio-sesion-correo a{
+    color:lightseagreen;
+    text-decoration: none;
+    transition: all .4s ease-in-out;
+    text-shadow: .2rem .5rem 1rem lightblue;
+}
+
+.inicio-sesion-correo a:hover{
+    color:lightcoral;
+    text-decoration: none;
+    text-shadow: .2rem .5rem .7rem white;
+}
+
